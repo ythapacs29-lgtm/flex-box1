@@ -1,0 +1,9 @@
+.parent{
+    background-color: #0E3386;
+    height: 200px;
+    display:flex;
+}
+.child{
+    display:flex;
+    
+}
