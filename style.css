@@ -1,9 +1,37 @@
-.parent{
-    background-color: #0E3386;
-    height: 200px;
-    display:flex;
+.nav-links{
+    display: flex;
+    gap: 20px;
+    list-style:none;
+    margin:0;
+    padding:0;
+    color: white;
+    background-color:#1f2937;
+    justify-content: space-between;
 }
-.child{
+
+.logo{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    font-family: sans-serif;
+    padding: 16px 80px;
+    color: white;
+    background-color:#1f2937;}
+
+.header{
+    background-color:#1f2937;
+
+}
+.sub-text{
     display:flex;
-    
+    flex-direction:vertical;
+    flex-basis:1;
+    align-items:center
+
+    font-size:20px;
+    font-family:sans-serif;
+}
+#button{
+    display: flex;
+    flex-direction:row;
 }
